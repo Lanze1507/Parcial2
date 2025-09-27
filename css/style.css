@@ -1,0 +1,145 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f4f7f9;
+  color: #333;
+}
+
+header {
+  background: #0077b6;
+  padding: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: white;
+}
+
+header h1 {
+  margin: 0;
+}
+
+#searchBar {
+  padding: 14px;
+  border-radius: 5px;
+  border: none;
+  width: 300px;
+}
+
+main {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
+  padding: 20px;
+}
+
+.featured {
+  background: white;
+  border-radius: 10px;
+  size: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+  padding: 20px;
+  text-align: center;
+  height: 100%;
+  width: 85%;
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  overflow: hidden; 
+
+}
+.featured p {
+  margin-top: 10px;
+  font-size: 14px;
+  line-height: 1.5;     
+  text-align: justify;   
+  word-wrap: break-word; 
+  max-height: 150px;     
+  font-family: Georgia, 'Times New Roman', Times, serif;   
+  font-weight: bold;
+}
+
+.pop {
+   background: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  height: 100%;
+  overflow: hidden;
+  text-align: center;
+  
+}
+
+
+.pop p {
+  margin-top: 10px;
+  font-size: 14px;
+  line-height: 1.5;     
+  text-align: justify;   
+  word-wrap: break-word; 
+  max-height: 150px;     
+  font-family: Georgia, 'Times New Roman', Times, serif;   
+  font-weight: bold;
+}
+
+.featured img {
+  width: 80%;
+  height: 80%;
+  border-radius: 10px;
+  display: block;
+  margin: 10px;
+  
+}
+
+.pop img {
+  width: 100%;
+  height: 80%;
+  border-radius: 10px;
+}
+
+.more-videos {
+  padding: 20px;
+}
+
+.video-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.video-card {
+  background: white;
+  border-radius: 10px;
+  height: 110%;
+  width: 110%;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.2);
+  text-emphasis: center;
+  cursor: pointer;
+}
+
+.video-card:hover {
+  transform: scale(1.05);
+}
+
+.video-card img {
+  width: 90%;
+  height: 60%;
+}
+
+.video-card p {
+  margin: 10px;
+  font-size: 14px;
+  border-radius: 5px;
+  padding: 5px;
+  color: darkcyan;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  font-style: italic;
+}
+
+.highlight {
+  background: rgba(106, 153, 255, 0.493);
+}
